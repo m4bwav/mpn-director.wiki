@@ -1,0 +1,1 @@
+This wiki describes Director 0.17.1 and was last updated on 2026-11-11. Report problems in the [issues](https://github.com/m4bwav/mpn-director/issues). On the Steam Workshop: [Director](https://steamcommunity.com/sharedfiles/filedetails/?id=3822329165). Split out of [madnesswright](https://github.com/m4bwav/madnesswright).
