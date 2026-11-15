@@ -22,3 +22,5 @@ It is on the Steam Workshop as [Director](https://steamcommunity.com/sharedfiles
 Director was a requested mod. It began inside [madnesswright](https://github.com/m4bwav/madnesswright), a modding toolkit for MADNESS: Project Nexus, as the worked example for its Harmony code route. It moved to this repository on 2026-11-11 with its history. The toolkit still supplies `mpn.py` (find the game, deploy, read the logs) and the skills that check and ship the mod, so a build expects a madnesswright clone next to this one.
 
 Author: m4bwav. Licence: see [LICENSE](https://github.com/m4bwav/mpn-director/blob/main/LICENSE).
+
+Source: [m4bwav/mpn-director](https://github.com/m4bwav/mpn-director). Made with [madnesswright](https://github.com/m4bwav/madnesswright).
